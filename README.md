@@ -47,7 +47,7 @@
 | Project | Description |
 | ------- | ----------- |
 | 🖼️ **[mnist_image_ddpm](https://github.com/shivvrai/mnist_image_ddpm)** | A Denoising Diffusion Probabilistic Model (DDPM) implementation for MNIST image generation. |
-| 🚨 **[Accident-detection](https://github.com/shivvrai/Accident-detection)** | A machine learning solution designed to automatically detect accidents from visual data. |
+| 📚 **[LibraryManagementSystem](https://github.com/shivvrai/LibraryManagementSystem)** | A robust system for managing library resources, user accounts, and daily operations. |
 | ⚡ **[gridops-ai](https://github.com/shivvrai/gridops-ai)** | An AI-powered tool for grid operations and management. |
 | 📊 **[customer_care_dashboard_analysis](https://github.com/shivvrai/customer_care_dashboard_analysis)** | A comprehensive PowerBI dashboard for analyzing customer care metrics. |
 | 🔍 **[Sorting-Algorithm-Visualizerv](https://github.com/shivvrai/Sorting-Algorithm-Visualizerv)** | An interactive visualization tool built in Python to understand how sorting algorithms work. |
