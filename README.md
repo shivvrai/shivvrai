@@ -12,7 +12,7 @@
 - 🔭 I’m currently working on exciting projects in **Machine Learning, Deep Learning, and Data Analytics**.
 - 🌱 I’m currently learning more about **Advanced AI architectures and Data Science**.
 - 👯 I’m looking to collaborate on **Open Source ML/AI projects**.
-- 📫 How to reach me: **[Add your LinkedIn/Email here]**
+- 📫 How to reach me: **[LinkedIn](https://www.linkedin.com/in/yashmitrai01/)** | **[Email](mailto:yashmitrai2004@gmail.com)**
 - ⚡ Fun fact: I love solving algorithmic challenges and visualizing data!
 
 ---
